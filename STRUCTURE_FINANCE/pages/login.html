@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập tài khoản</title> 
+    <link rel="stylesheet" href="/css/login.css">  
+     <!-- Thêm SweetAlert2 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <!-- Thêm SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script> 
+      
+</head>
+<body>
+    <form id="loginForm" class="form-register"> 
+        <h2>🔐 Đăng nhập</h2>
+        <input id="username" type="text" placeholder="Tên đăng nhập">
+        <input id="email" type="email" placeholder="email của bạn"> 
+        <input id="password" type="password" placeholder="Mật khẩu"> 
+        <button type="submit" class="btn-login">Đăng nhập</button>
+        <div class="footer">
+        <p>Chưa có tài khoản ? <a href="./register.html">Đăng ký ngay</a></p> 
+        </div>
+    </form>
+</body>
+<script src="/js/login.js"></script>
+</html>
